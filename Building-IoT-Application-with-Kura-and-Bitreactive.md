@@ -27,16 +27,20 @@ After installing Bitreactive you need to click on <set as target platform> and n
 To create a Bitreactive application click on `Create new project..` -> `Create new block..` -> Go to `Libraries` to drag and drop Blocks. [(Just follow the Hello World tutorial on the official website)](http://reference.bitreactive.com/tutorials/hello-world.html) to see how to create the Bitreactive project.
 
 The picture below shows the simple project that turn on the LED connected on pin 16 of Raspberry Pi.
+
 ![Agrinode](https://farm2.staticflickr.com/1557/23894408479_82ea3c0c19.jpg)
 
 Expand the project: Blink the LED.
 You need to use the `Timer Periodic` to generate the toggle time in some milliseconds.
+
 ![Agrinode project](https://farm2.staticflickr.com/1480/23966779790_1d32ed6383.jpg)
 
 After building the project without error. Bitreactive will create *.dpp file. Then right click -> choose `Quick build` to create *.dp file - for example: LEDdemo.dp (this file will be install to Raspberry Pi via Kura).
 
 Finally, deploy the app to Raspberry Pi:
 Make sure you have installed Kura on Raspberry Pi (check this link to see how: [Raspberry Pi Quick Start](http://eclipse.github.io/kura/doc/raspberry-pi-quick-start.html)). Open the Kura’s web console of your Raspberry Pi -> go to `Packages` on the left menu ->install two files (`reactiveblockslibraries.dp` and `LEDdemo.dp`) -> Enjoy your work :)
+
+![Agrinode project](http://reference.bitreactive.com/reference/images/tutorial/kura-deploy-packages.jpg)
 
 Check this link ([Configurable Kura Application](http://reference.bitreactive.com/tutorials/kura-tutorial.html)) for upgrading this demo: change the periodic time via Kura and send the LED status to MQTT broker.
  
