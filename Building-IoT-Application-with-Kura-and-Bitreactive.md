@@ -44,5 +44,6 @@ Make sure you have installed Kura on Raspberry Pi (check this link to see how: [
 
 Check this link ([Configurable Kura Application](http://reference.bitreactive.com/tutorials/kura-tutorial.html)) for upgrading this demo: change the periodic time via Kura and send the LED status to MQTT broker.
  
+### Video
 
 Check out my video for the very basic Kura and Bitreactive tutorial:
