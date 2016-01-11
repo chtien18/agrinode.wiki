@@ -48,3 +48,4 @@ Check this link ([Configurable Kura Application](http://reference.bitreactive.co
 
 Check out my video for the very basic Kura and Bitreactive tutorial:
 
+https://youtu.be/yeNBW3GE70o?list=PLtV11zT0dmmlL1uSuAvzgYuV5b0W2lUiu
