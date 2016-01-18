@@ -1,3 +1,5 @@
+### Raspberry Pi 2 Pinout
+![Raspberry pi 2 pinout](http://www.rasduino.com/wp-content/uploads/2015/12/raspberry_pi_2_pinout.jpg)
 
 ### References:
 1. http://www.modmypi.com/blog/hc-sr04-ultrasonic-range-sensor-on-the-raspberry-pi
