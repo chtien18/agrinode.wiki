@@ -1,7 +1,13 @@
-### List
+### Purpose
+
+This work aims to connect an ultrasonic sensor to a Raspberry Pi. and then, Raspberry Pi sends sensor data to IBM Bluemix.
+
+
+### List of device
 1. Ultrasonic sensor: HC SR04
 2. Resistor: 1K, 2K
 3. Raspberry pi 2
+
 ### Ultrasonic sensor
 
 Ultrasonic sensors are designed to sense object proximity or range using ultrasound reflection, to calculate the time it takes to reflect ultrasound waves between the sensor and a solid object.
