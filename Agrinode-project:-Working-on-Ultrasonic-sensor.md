@@ -1,7 +1,17 @@
 ### List
-1. Ultrasonic sensor: HY SRF05
-2. Resistor: 1K
+1. Ultrasonic sensor: HC SR04
+2. Resistor: 1K, 2K
 3. Raspberry pi 2
+### Ultrasonic sensor
+
+Ultrasonic sensors are designed to sense object proximity or range using ultrasound reflection, to calculate the time it takes to reflect ultrasound waves between the sensor and a solid object.
+
+A basic ultrasonic sensor consists of one or more ultrasonic transmitters, a receiver, and a control circuit. The transmitters emit a high frequency ultrasonic sound, which bounce off any nearby solid objects. Some of that ultrasonic noise is reflected and detected by the receiver on the sensor. That return signal is then processed by the control circuit to calculate the time difference between the signal being transmitted and received.
+
+The HC-SR04 Ultrasonic sensor has four pins: ground (GND), Echo Pulse Output (ECHO), Trigger Pulse Input (TRIG), and 5V Supply (Vcc). We power the module using Vcc, ground it using GND, and use Raspberry Pi to send an input signal to TRIG, which triggers the sensor to send an ultrasonic pulse. The pulse waves bounce off any nearby objects and some are reflected back to the sensor. The sensor detects these return waves and measures the time between the trigger and returned pulse, and then sends a 5V signal on the ECHO pin. (However, the input pin on the Raspberry Pi GPIO is rated at 3.3V. Sending a 5V signal into that unprotected 3.3V input port could damage your GPIO pins, which is something we want to avoid! We’ll need to use a small voltage divider circuit, consisting of two resistors, to lower the sensor output voltage to something our Raspberry Pi can handle.)
+
+![hc sr04 connection](https://www.modmypi.com/image/data/tutorials/hc-sr04/hc-sr04-tut-2.png)
+
 
 ### Sketch
 TriggerPin --> 16 GPIO
