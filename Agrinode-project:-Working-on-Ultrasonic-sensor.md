@@ -1,6 +1,8 @@
 ### Purpose
 
 This work aims to connect an ultrasonic sensor to a Raspberry Pi. and then, Raspberry Pi sends sensor data to IBM Bluemix.
+There are many ways to connect a device to IBM Bluemix such as IBM IoTF (IBM Internet of Thing Foundation), http protocol, MQTT...
+This work describes how to connect a Raspberry Pi to Bluemix via MQTT protocol (using Bitreactive broker).
 
 
 ### List of devices
