@@ -26,13 +26,14 @@ The HC-SR04 Ultrasonic sensor has four pins: ground (GND), Echo Pulse Output (EC
 
 
 
-TriggerPin --> 16 GPIO
+TriggerPin --> 36 GPIO
 
-EchoPin --> R 1k --> 18 GPIO
+EchoPin --> R 1k --> 38 GPIO
 
 ### Bitreactive blocks
-
+![ultrasonic demo](https://farm2.staticflickr.com/1661/24665763629_507c6d5729.jpg)
 
 ### References:
 1. http://www.modmypi.com/blog/hc-sr04-ultrasonic-range-sensor-on-the-raspberry-pi
 2. http://www.robot-electronics.co.uk/htm/srf05tech.htm
+3. http://www.bitreactive.com/kura-makes-the-iot-car-configurable/
