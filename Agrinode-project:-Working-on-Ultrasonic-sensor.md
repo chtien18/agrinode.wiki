@@ -1,7 +1,12 @@
 ### Purpose
 
 This work aims to connect an ultrasonic sensor to a Raspberry Pi. and then, Raspberry Pi sends sensor data to IBM Bluemix.
-There are many ways to connect a device to IBM Bluemix such as IBM IoTF (IBM Internet of Thing Foundation), http protocol, MQTT...
+There are many ways to connect a device to IBM Bluemix such as IBM IoTF (IBM Internet of Thing Foundation), http protocol, MQTT...(as picture below)
+
+![bitreactive and bluemix](http://www.bitreactive.com/wp-content/uploads/2015/07/remix-3_key.png)
+
+_Source: [Bitreactive Blocks for IBM Bluemix - www.bitreactive.com](http://www.bitreactive.com/reactive-blocks-for-ibm-bluemix/)_
+
 This work describes how to connect a Raspberry Pi to Bluemix via MQTT protocol (using Bitreactive broker).
 
 
@@ -14,7 +19,7 @@ This work describes how to connect a Raspberry Pi to Bluemix via MQTT protocol (
 
 Ultrasonic sensors are designed to sense object proximity or range using ultrasound reflection, to calculate the time it takes to reflect ultrasound waves between the sensor and a solid object.
 
-A basic ultrasonic sensor consists of one or more ultrasonic transmitters, a receiver, and a control circuit. The transmitters emit a high frequency ultrasonic sound, which bounce off any nearby solid objects. Some of that ultrasonic noise is reflected and detected by the receiver on the sensor. That return signal is then processed by the control circuit to calculate the time difference between the signal being transmitted and received.
+A basic ultrasonic sensor consists of one or more ultrasonic transmitters, a receiver, and a control circuit. The transmitters emit a high-frequency ultrasonic sound, which bounce off any nearby solid objects. Some of that ultrasonic noise is reflected and detected by the receiver on the sensor. That return signal is then processed by the control circuit to calculate the time difference between the signal being transmitted and received.
 
 The HC-SR04 Ultrasonic sensor has four pins: ground (GND), Echo Pulse Output (ECHO), Trigger Pulse Input (TRIG), and 5V Supply (Vcc). We power the module using Vcc, ground it using GND, and use Raspberry Pi to send an input signal to TRIG, which triggers the sensor to send an ultrasonic pulse. The pulse waves bounce off any nearby objects and some are reflected back to the sensor. The sensor detects these return waves and measures the time between the trigger and returned pulse, and then sends a 5V signal on the ECHO pin. (However, the input pin on the Raspberry Pi GPIO is rated at 3.3V. Sending a 5V signal into that unprotected 3.3V input port could damage your GPIO pins, which is something we want to avoid! We’ll need to use a small voltage divider circuit, consisting of two resistors, to lower the sensor output voltage to something our Raspberry Pi can handle.)
 
