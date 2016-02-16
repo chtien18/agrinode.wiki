@@ -37,6 +37,9 @@ EchoPin --> 18 GPIO
 
 ### Bitreactive blocks
 ![ultrasonic demo](https://farm2.staticflickr.com/1661/24665763629_507c6d5729.jpg)
+
+`With this blocks sketch. The bundles are installed to Raspberry Pi but they are not active. (figure below).`
+
 ### Video
 
 Part 1: Ultrasound sensor test
