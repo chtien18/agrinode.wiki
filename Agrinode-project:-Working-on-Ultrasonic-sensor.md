@@ -45,6 +45,10 @@ Part 1: Ultrasound sensor test
 
 This video show the work on connecting Ultrasound sensor to Raspberry Pi 2 using [Bitreactive](http://bitreactive.com) platform.
 
+Part 2: Publish data to IBM Bluemix via MQTT
+
+
+
 ### References:
 1. http://www.modmypi.com/blog/hc-sr04-ultrasonic-range-sensor-on-the-raspberry-pi
 2. http://www.robot-electronics.co.uk/htm/srf05tech.htm
