@@ -38,17 +38,19 @@ EchoPin --> 18 GPIO
 ### Bitreactive blocks
 ![ultrasonic demo](https://farm2.staticflickr.com/1661/24665763629_507c6d5729.jpg)
 
-`With this blocks sketch. The bundles are installed to Raspberry Pi but they are not active. (figure below).`
+`With this blocks sketch. The bundles are installed to Raspberry Pi but they are not active. (as shown in figure below).`
+
+![bundle](https://farm2.staticflickr.com/1580/24694472819_95a43e2068.jpg)
 
 ### Video
 
-Part 1: Ultrasound sensor test
+**Part 1: Ultrasound sensor test**
 
 [https://youtu.be/3vXT4y9YDlA](https://youtu.be/3vXT4y9YDlA)
 
 This video show the work on connecting Ultrasound sensor to Raspberry Pi 2 using [Bitreactive](http://bitreactive.com) platform.
 
-Part 2: Publish data to IBM Bluemix via MQTT
+**Part 2: Publish data to IBM Bluemix via MQTT**
 
 
 
