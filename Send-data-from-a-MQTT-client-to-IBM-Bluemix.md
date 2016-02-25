@@ -15,6 +15,12 @@ The figure below shows blocks of this app.
 
 In the figure, the block "Timer Periodic" will define trigger time to send data (5 second is default value). After the timeout, a MQTT message will be created by the function "createMessage". It will be the input for block "Robust MQTT" which is used to publish MQTTmessage to a broker (blocks2.bitreactive.com). To use this block, you need to define broker in function "mqttParameters".
 
+### Node Red application on IBM Bluemix
+
+#### requirement: you may have a [Bluemix account](https://console.ng.bluemix.net/)
+1. login to your account
+2. Create an application
+
 ### Completed code on Component.java
 
 `package mqtt.client.demo.mqttclient.component;`
