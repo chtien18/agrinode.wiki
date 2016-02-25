@@ -10,8 +10,8 @@ For the subscriber: I will use Node Red to build an application which subscribes
 
 This app is built on Bitreactive. The figure below shows blocks of this app.
 
-`
-package mqtt.client.demo.mqttclient.component;
+
+'package mqtt.client.demo.mqttclient.component;
 
 import no.ntnu.item.arctis.runtime.Block;
 import com.bitreactive.library.mqtt.MQTTConfigParam;
@@ -34,5 +34,4 @@ public class Component extends Block {
 		return m;
 	}
 
-}
-`
+} '
