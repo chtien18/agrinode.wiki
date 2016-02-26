@@ -39,6 +39,7 @@ To access Node Red workspace (figure below), just type the link: [http://agrinod
 
 By default, IBM does not lock your Node Red workspace. You can lock the workspace by defining "user name" and "password" in parameter environment (inside your Bluemix account).
 
+In the figure above, I build 2 flow. The first flow is to subscribe the topic "agrinode" to receive data (MQTT block), then shows data via debug block and put data to database (via MongoDB block). the second flow is to query data from database and export data to HTML page [http://agrinode.mybluemix.net/data](http://agrinode.mybluemix.net/data).
 
 ### Completed code on Component.java
 
