@@ -17,9 +17,19 @@ In the figure, the block "Timer Periodic" will define trigger time to send data 
 
 ### Node Red application on IBM Bluemix
 
-#### requirement: you may have a [Bluemix account](https://console.ng.bluemix.net/)
-1. login to your account
-2. Create an application
+#### Requirement: you may have a [Bluemix account](https://console.ng.bluemix.net/)
+1. login to your Bluemix account
+
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/127809747@N05/25150934482/in/datetaken/" title="2016-02-23"><img src="https://farm2.staticflickr.com/1666/25150934482_d1d398f24a.jpg" width="500" height="281" alt="2016-02-23"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
+2. Create a Node Red application
+
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/127809747@N05/24973630960/in/datetaken/" title="2016-02-25 (1)"><img src="https://farm2.staticflickr.com/1443/24973630960_0c0b223a50.jpg" width="500" height="281" alt="2016-02-25 (1)"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
+
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/127809747@N05/25269216795/in/datetaken/" title="2016-02-25 (2)"><img src="https://farm2.staticflickr.com/1567/25269216795_cca03769b0.jpg" width="500" height="281" alt="2016-02-25 (2)"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
+
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/127809747@N05/25176085621/in/datetaken/" title="2016-02-25 (3)"><img src="https://farm2.staticflickr.com/1633/25176085621_92f60a29dc.jpg" width="500" height="281" alt="2016-02-25 (3)"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
+
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/127809747@N05/24901554749/in/datetaken/" title="2016-02-25 (4)"><img src="https://farm2.staticflickr.com/1720/24901554749_2b0dc1cb1a.jpg" width="500" height="281" alt="2016-02-25 (4)"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
 
 ### Completed code on Component.java
 
