@@ -15,32 +15,6 @@ The figure below shows blocks of this app.
 
 In the figure, the block "Timer Periodic" will define trigger time to send data (5 second is default value). After the timeout, a MQTT message will be created by the function "createMessage". It will be the input for block "Robust MQTT" which is used to publish MQTTmessage to a broker (blocks2.bitreactive.com). To use this block, you need to define broker in function "mqttParameters".
 
-### Node Red application on IBM Bluemix
-
-#### Requirement: you may have a [Bluemix account](https://console.ng.bluemix.net/)
-1. login to your Bluemix account
-
-<a data-flickr-embed="true"  href="https://www.flickr.com/photos/127809747@N05/25150934482/in/datetaken/" title="2016-02-23"><img src="https://farm2.staticflickr.com/1666/25150934482_d1d398f24a.jpg" width="500" height="281" alt="2016-02-23"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
-
-2. Create a Node Red application
-
-<a data-flickr-embed="true"  href="https://www.flickr.com/photos/127809747@N05/24973630960/in/datetaken/" title="2016-02-25 (1)"><img src="https://farm2.staticflickr.com/1443/24973630960_0c0b223a50.jpg" width="500" height="281" alt="2016-02-25 (1)"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
-
-<a data-flickr-embed="true"  href="https://www.flickr.com/photos/127809747@N05/25269216795/in/datetaken/" title="2016-02-25 (2)"><img src="https://farm2.staticflickr.com/1567/25269216795_cca03769b0.jpg" width="500" height="281" alt="2016-02-25 (2)"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
-
-<a data-flickr-embed="true"  href="https://www.flickr.com/photos/127809747@N05/25176085621/in/datetaken/" title="2016-02-25 (3)"><img src="https://farm2.staticflickr.com/1633/25176085621_92f60a29dc.jpg" width="500" height="281" alt="2016-02-25 (3)"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
-
-<a data-flickr-embed="true"  href="https://www.flickr.com/photos/127809747@N05/24901554749/in/datetaken/" title="2016-02-25 (4)"><img src="https://farm2.staticflickr.com/1720/24901554749_2b0dc1cb1a.jpg" width="500" height="281" alt="2016-02-25 (4)"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
-
-Your app will be created on the link http://"your-app_name".mybluemix.net. In my case, my app is available on [http://agrinode.mybluemix.net/](http://agrinode.mybluemix.net/). To build your application, drag the function blocks on the left side then drop them to the workspace (similar to [Bitreactive](http://bitreactive.com)).
-To access Node Red workspace (figure below), just type the link: [http://agrinode.mybluemix.net/red](http://agrinode.mybluemix.net/red) on your browser.
-
-<a data-flickr-embed="true"  href="https://www.flickr.com/photos/127809747@N05/25150950952/in/datetaken/" title="2016-02-23 (1)"><img src="https://farm2.staticflickr.com/1542/25150950952_0c9f5d0fed.jpg" width="500" height="281" alt="2016-02-23 (1)"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
-
-By default, IBM does not lock your Node Red workspace. You can lock the workspace by defining "user name" and "password" in parameter environment (inside your Bluemix account).
-
-In the figure above, I build 2 flow. The first flow is to subscribe the topic "agrinode" to receive data (MQTT block), then shows data via debug block and put data to database (via MongoDB block). the second flow is to query data from database and export data to HTML page [http://agrinode.mybluemix.net/data](http://agrinode.mybluemix.net/data).
-
 ### Completed code on Component.java
 
 `package mqtt.client.demo.mqttclient.component;`
@@ -69,3 +43,30 @@ In the figure above, I build 2 flow. The first flow is to subscribe the topic "a
 		return m;
 	}
 `}`
+
+### Node Red application on IBM Bluemix
+
+#### Requirement: you may have a [Bluemix account](https://console.ng.bluemix.net/)
+1. login to your Bluemix account
+
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/127809747@N05/25150934482/in/datetaken/" title="2016-02-23"><img src="https://farm2.staticflickr.com/1666/25150934482_d1d398f24a.jpg" width="500" height="281" alt="2016-02-23"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
+
+2. Create a Node Red application
+
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/127809747@N05/24973630960/in/datetaken/" title="2016-02-25 (1)"><img src="https://farm2.staticflickr.com/1443/24973630960_0c0b223a50.jpg" width="500" height="281" alt="2016-02-25 (1)"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
+
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/127809747@N05/25269216795/in/datetaken/" title="2016-02-25 (2)"><img src="https://farm2.staticflickr.com/1567/25269216795_cca03769b0.jpg" width="500" height="281" alt="2016-02-25 (2)"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
+
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/127809747@N05/25176085621/in/datetaken/" title="2016-02-25 (3)"><img src="https://farm2.staticflickr.com/1633/25176085621_92f60a29dc.jpg" width="500" height="281" alt="2016-02-25 (3)"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
+
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/127809747@N05/24901554749/in/datetaken/" title="2016-02-25 (4)"><img src="https://farm2.staticflickr.com/1720/24901554749_2b0dc1cb1a.jpg" width="500" height="281" alt="2016-02-25 (4)"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
+
+Your app will be created on the link http://"your-app_name".mybluemix.net. In my case, my app is available on [http://agrinode.mybluemix.net/](http://agrinode.mybluemix.net/). To build your application, drag the function blocks on the left side then drop them to the workspace (similar to [Bitreactive](http://bitreactive.com)).
+To access Node Red workspace (figure below), just type the link: [http://agrinode.mybluemix.net/red](http://agrinode.mybluemix.net/red) on your browser.
+
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/127809747@N05/25150950952/in/datetaken/" title="2016-02-23 (1)"><img src="https://farm2.staticflickr.com/1542/25150950952_0c9f5d0fed.jpg" width="500" height="281" alt="2016-02-23 (1)"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
+
+By default, IBM does not lock your Node Red workspace. You can lock the workspace by defining "user name" and "password" in parameter environment (inside your Bluemix account).
+
+In the figure above, I build 2 flow. The first flow is to subscribe the topic "agrinode" to receive data (MQTT block), then shows data via debug block and put data to database (via MongoDB block). the second flow is to query data from database and export data to HTML page [http://agrinode.mybluemix.net/data](http://agrinode.mybluemix.net/data).
+
