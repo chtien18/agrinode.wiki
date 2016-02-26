@@ -32,10 +32,13 @@ In the figure, the block "Timer Periodic" will define trigger time to send data 
 
 <a data-flickr-embed="true"  href="https://www.flickr.com/photos/127809747@N05/24901554749/in/datetaken/" title="2016-02-25 (4)"><img src="https://farm2.staticflickr.com/1720/24901554749_2b0dc1cb1a.jpg" width="500" height="281" alt="2016-02-25 (4)"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
 
-Your app will be created on the link http://<your-app_name>.mybluemix.net. In my case, my app is available on [http://agrinode.mybluemix.net/](http://agrinode.mybluemix.net/).
-To access Node Red workspace (figure below), just type the link: [http://agrinode.mybluemix.net/red](http://agrinode.mybluemix.net/red).
+Your app will be created on the link http://"your-app_name".mybluemix.net. In my case, my app is available on [http://agrinode.mybluemix.net/](http://agrinode.mybluemix.net/). To build your application, drag the function blocks on the left side then drop them to the workspace (similar to [Bitreactive](http://bitreactive.com)).
+To access Node Red workspace (figure below), just type the link: [http://agrinode.mybluemix.net/red](http://agrinode.mybluemix.net/red) on your browser.
 
 <a data-flickr-embed="true"  href="https://www.flickr.com/photos/127809747@N05/25150950952/in/datetaken/" title="2016-02-23 (1)"><img src="https://farm2.staticflickr.com/1542/25150950952_0c9f5d0fed.jpg" width="500" height="281" alt="2016-02-23 (1)"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
+
+By default, IBM does not lock your Node Red workspace. You can lock the workspace by defining "user name" and "password" in parameter environment (inside your Bluemix account).
+
 
 ### Completed code on Component.java
 
