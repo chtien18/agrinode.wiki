@@ -11,7 +11,7 @@ On your Pc **_Open Network and sharing center_**
 
 Then configure Network as follow
 
-![ip configure](https://jo6vjw.dm2303.livefilestore.com/y3mfs-lkH4fSgkxWlCv56t_M2RIVAS2BI2dYcuuxdWFqHG4sR7wq5hBOK2o8ED9r-ecpJ1_i6NFQIhSYG_8-600UNY35f1VQd7hHUcB7e9AESeCRyIlD7gDZuGzOoYr-qL5NPvDAZSUzHL5N7lcDfoBv_2GRHrRiElXCyIsZdFMtvA/2016-03-14%20%284%29.png?psid=1)
+![ip configure](https://jp6vjw.dm2303.livefilestore.com/y3mNa9LlGdrOa4EqbwsBLz5zu1cgOo7EB9bvP2DhiMiAjR_KW4zL10qmtns0ybC7TxyOKipwLzuteYKZzFu5DyiW4pruuoLrzjTQg_CM4RPOCcS8UHwkmpo_DFluFf0Xvt5Hb2WUt-Yu3kcc94uHrUJK2IRgIV-BWA9Ene8Xk2zO30/2016-03-14%20%285%29.png?psid=1)
 
 
 Now you can access Raspberry Pi via Kura
