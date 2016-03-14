@@ -15,3 +15,5 @@ Then configure Network as follow
 
 
 Now you can access Raspberry Pi via Kura
+
+![kura](https://ju6vjw.dm2303.livefilestore.com/y3mXtfT5ozrgJivuoH9wPAx-vOeGmF8bjk0bn5tKDu4j-E5HlauR29H0l_fjqh9b5Q1iKVZs-AYB_IKY5sNu8nks_ni1VJRQ6F8e6qjnRjcSG790DhDQRjykta_ZWhaLNdVu2aUraKPxfrUt2azrW7_4-_gEOqbEwXVtXM_0_ntMko/2016-03-14%20%286%29.png?psid=1)
