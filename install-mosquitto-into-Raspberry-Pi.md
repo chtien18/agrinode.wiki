@@ -1,22 +1,22 @@
 *** Installing the MQTT  “mosquitto”
 
-'sudo wget http://repo.mosquitto.org/debian/mosquitto-repo.gpg.key'
+`'sudo wget http://repo.mosquitto.org/debian/mosquitto-repo.gpg.key'`
 
-'sudo apt-key add mosquitto-repo.gpg.key'
+`'sudo apt-key add mosquitto-repo.gpg.key'`
 
-'cd /etc/apt/sources.list.d/'
+`'cd /etc/apt/sources.list.d/'`
 
-'sudo wget http://repo.mosquitto.org/debian/mosquitto-wheezy.list'
+`'sudo wget http://repo.mosquitto.org/debian/mosquitto-wheezy.list'`
 
-'sudo apt-get update'
+`'sudo apt-get update'`
 
-'sudo apt-get install mosquitto'
+`'sudo apt-get install mosquitto'`
 
 mosquitto – the MQTT broker (or in other words, a server)
 mosquitto-clients – command line clients, very useful in debugging
 python-mosquitto – the Python language bindings
 
-'sudo apt-get install mosquitto mosquitto-clients python-mosquitto'
+`'sudo apt-get install mosquitto mosquitto-clients python-mosquitto'`
 
 As is the case with most packages from Debian, the broker is immediately started.  Since we have to configure it first, stop it.
 
@@ -28,25 +28,29 @@ Open the file as follows:
 
 Now your /etc/mosquitto.conf files should look like:
 
-'# Place your local configuration in /etc/mosquitto/conf.d/
-#
-# A full description of the configuration file is at
-# /usr/share/doc/mosquitto/examples/mosquitto.conf.example
+`# Place your local configuration in /etc/mosquitto/conf.d/`
+`#`
+`# A full description of the configuration file is at`
+`# /usr/share/doc/mosquitto/examples/mosquitto.conf.example`
 
-pid_file /var/run/mosquitto.pid
+`pid_file /var/run/mosquitto.pid`
 
-persistence true
-persistence_location /var/lib/mosquitto/
+`persistence true`
+`persistence_location /var/lib/mosquitto/`
 
-log_dest topic
+`log_dest topic`
 
 
-log_type error
-log_type warning
-log_type notice
-log_type information
+`log_type error`
+`log_type warning`
+`log_type notice`
+`log_type information`
 
-connection_messages true
-log_timestamp true
+`connection_messages true`
+`log_timestamp true`
 
-include_dir /etc/mosquitto/conf.d'
+`include_dir /etc/mosquitto/conf.d'`
+
+*** Starting the Mosquitto Server
+
+`sudo /etc/init.d/mosquitto start`
