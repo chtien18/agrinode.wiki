@@ -54,3 +54,6 @@ Now your /etc/mosquitto.conf files should look like:
 *** Starting the Mosquitto Server
 
 `sudo /etc/init.d/mosquitto start`
+
+*** Referrence
+http://www.switchdoc.com/2016/02/tutorial-installing-and-testing-mosquitto-mqtt-on-raspberry-pi/
