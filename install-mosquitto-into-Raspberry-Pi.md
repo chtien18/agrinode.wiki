@@ -72,6 +72,7 @@ Now your /etc/mosquitto.conf files should look like:
 `sudo /etc/init.d/mosquitto start`
 
 *** Referrence
+
 http://www.switchdoc.com/2016/02/tutorial-installing-and-testing-mosquitto-mqtt-on-raspberry-pi/
 
 https://www.raspberrypi.org/forums/viewtopic.php?f=28&t=125532
