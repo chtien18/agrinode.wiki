@@ -19,6 +19,12 @@ python-mosquitto – the Python language bindings
 `'sudo apt-get install mosquitto mosquitto-clients python-mosquitto'`
 
 As is the case with most packages from Debian, the broker is immediately started.  Since we have to configure it first, stop it.
+`pi@RedPi ~ $ cd`
+`pi@RedPi ~ $ git clone https://github.com/owntracks/tools mosquitto`
+`pi@RedPi ~ $ cd mosquitto`
+`pi@RedPi ~ $ sudo ./mosquitto-setup.sh`
+`pi@RedPi ~ $ sudo vi /etc/mosquitto/conf.d/mosquitto.conf`
+`(Remove double slashes in last 4 lines, change server.crt to RedPi.crt and server.key to RedPi.key in last 3 lines)`
 
 *** Configuring and Starting the Mosquitto Server
 
